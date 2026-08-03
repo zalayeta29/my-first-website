@@ -5,16 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Zalayeta29 | Portfolio</title>
-.cursor {
-  color: #00e5ff;
-  animation: blink 0.8s infinite;
-}
 
-@keyframes blink {
-  50% {
-    opacity: 0;
-  }
-}
   <style>
     * {
       margin: 0;
@@ -252,7 +243,7 @@
 
         <div class="badge">🚀 Welcome to my portfolio</div>
 
-        <h1><span id="typing"></span><span class="cursor">|</span></h1>
+        <h1>Hi, I'm <span>Zalayeta29</span></h1>
 
         <p>
           I'm learning web development, exploring technology,
@@ -344,19 +335,6 @@
   <footer>
     <p>© 2026 Zalayeta29 · Built with HTML & CSS</p>
   </footer>
-<script>
-  const text = "Hi, I'm Zalayeta29";
-  let index = 0;
 
-  function typeText() {
-    if (index < text.length) {
-      document.getElementById("typing").textContent += text.charAt(index);
-      index++;
-      setTimeout(typeText, 100);
-    }
-  }
-
-  typeText();
-</script>
 </body>
 </html>
