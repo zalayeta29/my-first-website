@@ -222,6 +222,18 @@
       }
     }
   </style>
+  <style>
+.hidden {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
 </head>
 
 <body>
@@ -335,6 +347,21 @@
   <footer>
     <p>© 2026 Zalayeta29 · Built with HTML & CSS</p>
   </footer>
+<script>
+const elements = document.querySelectorAll("section, .card");
 
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+});
+
+elements.forEach(element => {
+  element.classList.add("hidden");
+  observer.observe(element);
+});
+</script>
 </body>
 </html>
